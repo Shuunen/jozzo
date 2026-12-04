@@ -7,6 +7,7 @@ All notable changes to this project are documented here.
 ### Changed
 
 - Darken the editor colors to follow the theme color
+- Turn off the turbo update notifier
 
 ## [1.1.1]
 
